@@ -1,3 +1,6 @@
 {
-  "recommendations": ["svelte.svelte-vscode"]
+  "recommendations": [
+    "vuetifyjs.vuetify-vscode",
+    "vue.volar"
+  ]
 }

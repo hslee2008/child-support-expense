@@ -1,38 +1,88 @@
-# create-svelte
+# child-support-expense
 
-Everything you need to build a Svelte project, powered by [`create-svelte`](https://github.com/sveltejs/kit/tree/master/packages/create-svelte).
+Scaffolded with Vuetify CLI.
 
-## Creating a project
+## ❗️ Documentation
 
-If you're seeing this, you've probably already done this step. Congrats!
+- Primary docs: https://vuetifyjs.com/
+- Getting started guide: https://vuetifyjs.com/en/getting-started/installation/
+- Community support: https://community.vuetifyjs.com/
+- Issue tracker: https://issues.vuetifyjs.com/
+
+## 🧱 Stack
+
+- Framework: Nuxt 4
+- UI Library: Vuetify
+- Language: TypeScript
+- Package manager: yarn
+
+## 🧭 Start Here
+
+- Main entry: `app/app.vue`
+- Main app component: `app/app.vue`
+- Main styles: `app/assets/styles/`
+- Plugin setup: `app/plugins/`
+
+## 📁 Project Structure
+
+- `app/pages/` — application routes
+- `app/components/` — reusable Vue components
+- `app/assets/` — styles and static assets used in app
+- `app/plugins/` — Nuxt plugins
+- `public/` — static public files
+
+## ✨ Enabled Features
+
+- ESLint
+- Vuetify MCP
+
+## 💿 Install
+
+Use your selected package manager (yarn) to install dependencies:
 
 ```bash
-# create a new project in the current directory
-npm create svelte@latest
-
-# create a new project in my-app
-npm create svelte@latest my-app
+yarn install
 ```
 
-## Developing
-
-Once you've created a project and installed dependencies with `npm install` (or `pnpm install` or `yarn`), start a development server:
+## 🚀 Quick Start
 
 ```bash
-npm run dev
-
-# or start the server and open the app in a new browser tab
-npm run dev -- --open
+yarn install
+yarn dev
 ```
 
-## Building
-
-To create a production version of your app:
+## 🏗️ Build
 
 ```bash
-npm run build
+yarn build
 ```
 
-You can preview the production build with `npm run preview`.
+## 🧪 Available Scripts
 
-> To deploy your app, you may need to install an [adapter](https://kit.svelte.dev/docs/adapters) for your target environment.
+- `yarn build`
+- `yarn dev`
+- `yarn generate`
+- `yarn preview`
+- `yarn postinstall`
+- `yarn lint`
+- `yarn lint:fix`
+
+## 🤖 Vuetify MCP Server
+
+This project is configured with the Vuetify Model Context Protocol (MCP) server.
+To install and configure the MCP server for your favorite IDE (Cursor, Trae, Windsurf, VS Code, Claude Desktop, etc.) run:
+
+```bash
+yarn dlx @vuetify/mcp-cli
+```
+
+This will open an interactive setup wizard to help you connect your AI assistant to the Vuetify ecosystem.
+
+## 💪 Support Vuetify Development
+
+This project uses Vuetify - an MIT licensed Open Source project. We are glad to welcome contributors and any support for ongoing development:
+
+- Contribute to Vuetify and ecosystem projects: https://github.com/vuetifyjs
+- Request enterprise support: https://support.vuetifyjs.com/
+- Sponsor on GitHub: https://github.com/sponsors/vuetifyjs
+- Support on Open Collective: https://opencollective.com/vuetify
