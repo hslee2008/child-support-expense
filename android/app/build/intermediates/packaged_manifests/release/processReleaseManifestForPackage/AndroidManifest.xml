@@ -22,7 +22,7 @@
      the abbreviated format.
 -->
 <manifest xmlns:android="http://schemas.android.com/apk/res/android"
-    package="app.web.child_support_expense.twa"
+    package="app.web.child_support_expanse.twa"
     android:versionCode="9"
     android:versionName="9" >
 
@@ -43,13 +43,13 @@
     </queries>
 
     <permission
-        android:name="app.web.child_support_expense.twa.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+        android:name="app.web.child_support_expanse.twa.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
         android:protectionLevel="signature" />
 
-    <uses-permission android:name="app.web.child_support_expense.twa.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION" />
+    <uses-permission android:name="app.web.child_support_expanse.twa.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION" />
 
     <application
-        android:name="app.web.child_support_expense.twa.Application"
+        android:name="app.web.child_support_expanse.twa.Application"
         android:allowBackup="true"
         android:appComponentFactory="androidx.core.app.CoreComponentFactory"
         android:extractNativeLibs="false"
@@ -84,7 +84,7 @@
             </intent-filter>
         </activity>
         <activity
-            android:name="app.web.child_support_expense.twa.LauncherActivity"
+            android:name="app.web.child_support_expanse.twa.LauncherActivity"
             android:alwaysRetainTaskState="true"
             android:exported="true"
             android:label="@string/launcherName" >
@@ -163,7 +163,7 @@
         </provider>
 
         <service
-            android:name="app.web.child_support_expense.twa.DelegationService"
+            android:name="app.web.child_support_expanse.twa.DelegationService"
             android:enabled="@bool/enableNotification"
             android:exported="@bool/enableNotification" >
             <meta-data
@@ -201,7 +201,7 @@
 
         <provider
             android:name="androidx.startup.InitializationProvider"
-            android:authorities="app.web.child_support_expense.twa.androidx-startup"
+            android:authorities="app.web.child_support_expanse.twa.androidx-startup"
             android:exported="false" >
             <meta-data
                 android:name="androidx.emoji2.text.EmojiCompatInitializer"

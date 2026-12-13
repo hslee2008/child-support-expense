@@ -1,7 +1,7 @@
 {
     "logs": [
         {
-            "outputFile": "app.web.child_support_expense.twa.app-mergeReleaseResources-25:/values-kn/values-kn.xml",
+            "outputFile": "app.web.child_support_expanse.twa.app-mergeReleaseResources-25:/values-kn/values-kn.xml",
             "map": [
                 {
                     "source": "C:\\Users\\user\\.gradle\\caches\\8.11.1\\transforms\\49e33416d546bb21d02889a3b399b693\\transformed\\browser-1.10.0\\res\\values-kn\\values-kn.xml",

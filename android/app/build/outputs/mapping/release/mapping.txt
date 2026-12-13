@@ -3,8 +3,8 @@
 # min_api: 24
 # common_typos_disable
 # {"id":"com.android.tools.r8.mapping","version":"2.2"}
-# pg_map_id: 77e8836
-# pg_map_hash: SHA-256 77e8836627c89515cbaa73eab10d4904b43e8dbb6495dd0d373b55f7e0733891
+# pg_map_id: 93bd980
+# pg_map_hash: SHA-256 93bd98089264fea0716586062d3eb51214d473fd52858c2569c5deb1565a1294
 android.app.AppComponentFactory -> android.app.AppComponentFactory:
 # {"id":"com.android.tools.r8.synthesized"}
     void <clinit>() -> <clinit>
@@ -21142,15 +21142,15 @@ androidx.versionedparcelable.VersionedParcelParcel -> androidx.versionedparcelab
     1:6:void writeBoolean(boolean):181:181 -> y
 androidx.versionedparcelable.VersionedParcelable -> P.a:
 # {"id":"sourceFile","fileName":"VersionedParcelable.java"}
-app.web.child_support_expense.twa.Application -> app.web.child_support_expense.twa.Application:
+app.web.child_support_expanse.twa.Application -> app.web.child_support_expanse.twa.Application:
 # {"id":"sourceFile","fileName":"Application.java"}
     1:4:void <init>():20:20 -> <init>
     1:4:void onCreate():26:26 -> onCreate
-app.web.child_support_expense.twa.DelegationService -> app.web.child_support_expense.twa.DelegationService:
+app.web.child_support_expanse.twa.DelegationService -> app.web.child_support_expanse.twa.DelegationService:
 # {"id":"sourceFile","fileName":"DelegationService.java"}
     1:4:void <init>():5:5 -> <init>
     1:4:void onCreate():9:9 -> onCreate
-app.web.child_support_expense.twa.LauncherActivity -> app.web.child_support_expense.twa.LauncherActivity:
+app.web.child_support_expanse.twa.LauncherActivity -> app.web.child_support_expanse.twa.LauncherActivity:
 # {"id":"sourceFile","fileName":"LauncherActivity.java"}
     1:4:void <init>():25:25 -> <init>
     1:5:android.net.Uri getLaunchingUrl():48:48 -> j
