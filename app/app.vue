@@ -3,16 +3,25 @@
     <v-main>
       <nuxt-page />
     </v-main>
-    <v-btn
-      class="ma-2"
-      icon="mdi-theme-light-dark"
-      location="top right"
-      position="absolute"
-      @click="$vuetify.theme.cycle()"
-    />
+
+    <v-bottom-navigation>
+      <v-btn to="/">
+        <v-icon>mdi-calculator</v-icon>
+
+        <span>계산기</span>
+      </v-btn>
+
+      <v-btn to="/table">
+        <v-icon>mdi-table</v-icon>
+
+        <span>기준표</span>
+      </v-btn>
+
+      <v-btn to="/link">
+        <v-icon>mdi-link</v-icon>
+
+        <span>링크</span>
+      </v-btn>
+    </v-bottom-navigation>
   </v-app>
 </template>
-
-<script lang="ts" setup>
-  //
-</script>
